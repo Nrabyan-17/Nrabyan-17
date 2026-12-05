@@ -36,7 +36,7 @@
 
 <div gap-bottom: "5px">
     <h3>Tools:</h3>
-    <img src="https://skillicons.dev/icons?i=postman,git,figma,idea,vscode,notion,obsidian,androidstudio,slack">
+    <img src="https://skillicons.dev/icons?i=postman,git,figma,idea,vscode,notion,obsidian,androidstudio,eclipse">
 </div> 
 
 
