@@ -26,12 +26,12 @@
 <hr>
 <div margin-bottom:"5px">
     <h3>Front-end:</h3>
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwindcss,bootstrap,alpinejs,nextjs,vite,npm,dart,flutter">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwindcss,bootstrap,alpinejs,nextjs,livewire,vite,npm,dart,flutter">
 </div>
 
 <div gap-bottom: "5px">
     <h3>Back-end & Databases:</h3>
-    <img src="https://skillicons.dev/icons?i=java,python,nodejs,expressjs,dotnet,php,laravel,mysql,postgresql,sqlite,supabase">
+    <img src="https://skillicons.dev/icons?i=java,python,nodejs,expressjs,dotnet,asp,php,laravel,mysql,postgresql,sqlite,supabase">
 </div>
 
 <div gap-bottom: "5px">
